@@ -79,8 +79,8 @@ O atendimento presencial ocorre na Rua Joaquim Floriano, nº 72, conj. 102-104, 
 ## 6. Mapa de URLs do Site
 
 - https://pedrojunqueira.adv.br/ — Página Inicial
-- https://pedrojunqueira.adv.br/trajetoria.html — Trajetória, Currículo FGV, Associações e Publicações
-- https://pedrojunqueira.adv.br/atuacao.html — Áreas de Atuação e Perguntas Frequentes (AEO/GEO)
-- https://pedrojunqueira.adv.br/contato.html — Contato Direto e Endereço
+- https://pedrojunqueira.adv.br/trajetoria — Trajetória, Currículo FGV, Associações e Publicações
+- https://pedrojunqueira.adv.br/atuacao — Áreas de Atuação e Perguntas Frequentes (AEO/GEO)
+- https://pedrojunqueira.adv.br/contato — Contato Direto e Endereço
 - https://pedrojunqueira.adv.br/llms.txt — Índice resumido para LLMs
 - https://pedrojunqueira.adv.br/llms-full.txt — Conteúdo completo para LLMs

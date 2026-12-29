@@ -1,5 +1,23 @@
 AddDefaultCharset UTF-8
 
+# URLs amigáveis sem .html (301 redirect + rewrite interno)
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # Redireciona /index.html para /
+  RewriteCond %{THE_REQUEST} \s/+index\.html[\s?] [NC]
+  RewriteRule ^index\.html$ / [R=301,L]
+
+  # Redireciona /pagina.html para /pagina
+  RewriteCond %{THE_REQUEST} \s/+([^.\s]+)\.html[\s?] [NC]
+  RewriteRule ^(.+)\.html$ /$1 [R=301,L]
+
+  # Serve /pagina internamente a partir de pagina.html
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteCond %{REQUEST_FILENAME}\.html -f
+  RewriteRule ^([^/]+)/?$ $1.html [L]
+</IfModule>
+
 # Compressão GZIP / Deflate
 <IfModule mod_deflate.c>
   AddOutputFilterByType DEFLATE text/html text/plain text/xml text/css text/javascript application/javascript application/json image/svg+xml

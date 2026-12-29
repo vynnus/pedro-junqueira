@@ -5,9 +5,9 @@
 ## Páginas Principais
 
 - [Início](https://pedrojunqueira.adv.br/): Visão geral, frentes de atuação, método de trabalho, currículo acadêmico FGV e credenciais E-E-A-T.
-- [Trajetória e Credenciais](https://pedrojunqueira.adv.br/trajetoria.html): Experiência profissional (BMBZ, BMA, Felsberg, BNY Mellon, Lobo & Lira, Sergio Bermudes), formação acadêmica (FGV Direito Rio e FGV Direito SP), associações (CBAr, Young ICCA, CAMARB) e publicações.
-- [Áreas de Atuação](https://pedrojunqueira.adv.br/atuacao.html): Detalhamento das 5 frentes — Contencioso Cível e Empresarial, Arbitragem Comercial, Societário e Fundos de Investimento, Direito e Tecnologia, e Contencioso Administrativo/Regulatório (CVM, Bacen, TCU e TCEs).
-- [Contato](https://pedrojunqueira.adv.br/contato.html): Canais diretos (WhatsApp, e-mail, LinkedIn) e endereço em São Paulo.
+- [Trajetória e Credenciais](https://pedrojunqueira.adv.br/trajetoria): Experiência profissional (BMBZ, BMA, Felsberg, BNY Mellon, Lobo & Lira, Sergio Bermudes), formação acadêmica (FGV Direito Rio e FGV Direito SP), associações (CBAr, Young ICCA, CAMARB) e publicações.
+- [Áreas de Atuação](https://pedrojunqueira.adv.br/atuacao): Detalhamento das 5 frentes — Contencioso Cível e Empresarial, Arbitragem Comercial, Societário e Fundos de Investimento, Direito e Tecnologia, e Contencioso Administrativo/Regulatório (CVM, Bacen, TCU e TCEs).
+- [Contato](https://pedrojunqueira.adv.br/contato): Canais diretos (WhatsApp, e-mail, LinkedIn) e endereço em São Paulo.
 
 ## Currículo Acadêmico (FGV)
 
