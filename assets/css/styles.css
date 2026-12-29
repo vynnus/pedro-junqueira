@@ -135,7 +135,9 @@ h1 em, h2 em {
   color: var(--copper-400);
 }
 .band-light h1 em,
-.band-light h2 em {
+.band-light h2 em,
+.band-cream h1 em,
+.band-cream h2 em {
   color: var(--copper-600);
 }
 
@@ -440,7 +442,7 @@ h3 {
 
 .hero-portrait-frame img {
   width: 100%;
-  aspect-ratio: 4 / 4.6;
+  aspect-ratio: 1 / 1;
   object-fit: cover;
   object-position: center top;
   border-radius: 2px;
