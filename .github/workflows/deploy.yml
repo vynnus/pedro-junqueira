@@ -1,0 +1,30 @@
+name: Deploy to cPanel
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Pull latest changes from GitHub into cPanel
+        run: |
+          RESPONSE=$(curl -sS --fail-with-body \
+            -H "Authorization: cpanel amafed69:${{ secrets.CPANEL_API_TOKEN }}" \
+            --get "https://sh-pro44.hostgator.com.br:2083/execute/VersionControl/update" \
+            --data-urlencode "repository_root=/home3/amafed69/repositories/pedro-junqueira" \
+            --data-urlencode "branch=main")
+          echo "$RESPONSE"
+          echo "$RESPONSE" | grep -q '"status":1'
+
+      - name: Trigger cPanel Deploy HEAD Commit
+        run: |
+          RESPONSE=$(curl -sS --fail-with-body \
+            -H "Authorization: cpanel amafed69:${{ secrets.CPANEL_API_TOKEN }}" \
+            --get "https://sh-pro44.hostgator.com.br:2083/execute/VersionControlDeployment/create" \
+            --data-urlencode "repository_root=/home3/amafed69/repositories/pedro-junqueira")
+          echo "$RESPONSE"
+          echo "$RESPONSE" | grep -q '"status":1'
