@@ -11,9 +11,9 @@
   --parchment-50: #faf8f3;
   --parchment-100: #f5f2ea;
   --parchment-200: #e8e2d5;
-  --copper-600: #9f5929;
-  --copper-500: #b86b35;
-  --copper-400: #d0844e;
+  --copper-600: #824419;
+  --copper-500: #965020;
+  --copper-400: #e39d69;
   --ink-900: #0b1a2c;
   --ink-700: #2c3e52;
   --ink-500: #556577;
@@ -180,7 +180,7 @@ h3 {
   font-weight: 500;
   letter-spacing: 0.22em;
   text-transform: uppercase;
-  color: rgba(245, 242, 234, 0.72);
+  color: rgba(245, 242, 234, 0.86);
   white-space: nowrap;
 }
 .brand-sub::before {
@@ -421,7 +421,7 @@ h3 {
   gap: 0.75rem 1.75rem;
   font-size: 0.82rem;
   letter-spacing: 0.06em;
-  color: rgba(245, 242, 234, 0.72);
+  color: rgba(245, 242, 234, 0.86);
 }
 
 .hero-portrait-wrap {
@@ -778,7 +778,7 @@ h3 {
   gap: 1rem;
   padding-top: 1.5rem;
   font-size: 0.8rem;
-  color: rgba(245, 242, 234, 0.56);
+  color: rgba(245, 242, 234, 0.84);
 }
 
 /* ==========================================================================

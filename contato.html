@@ -27,9 +27,11 @@
   <meta name="twitter:image" content="https://pedrojunqueira.adv.br/assets/img/og-pedro-junqueira.jpg" />
   <meta name="twitter:image:alt" content="Pedro Junqueira — Contato para atendimento jurídico em Resolução de Disputas e Tecnologia" />
 
+  <link rel="preload" as="image" href="assets/img/og-contato.webp" fetchpriority="high" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" /></noscript>
   <link rel="stylesheet" href="assets/css/styles.css" />
 
   <script type="application/ld+json">
@@ -152,7 +154,7 @@
         <div class="card-editorial">
           <span class="eyebrow">Mensagem Rápida</span>
           <h2 style="margin-top:0.75rem; font-size:2.1rem;">Enviar resumo do <em>caso</em></h2>
-          <form class="form-stack" style="margin-top:1.25rem;" data-contact-form novalidate>
+          <form class="form-stack" style="margin-top:1.25rem;" data-contact-form toolname="enviar_contato_pedro_junqueira" tooldescription="Prepara mensagem de contato para o advogado Pedro Junqueira via WhatsApp" novalidate>
             <div class="field">
               <label for="nome">Nome completo</label>
               <input id="nome" name="nome" type="text" required autocomplete="name" placeholder="Seu nome" />

@@ -27,10 +27,12 @@
   <meta name="twitter:image" content="https://pedrojunqueira.adv.br/assets/img/og-pedro-junqueira.jpg" />
   <meta name="twitter:image:alt" content="Pedro Junqueira — Advogado especialista em Resolução de Disputas e Tecnologia (OAB/SP 432.516)" />
 
-  <!-- Fonts -->
+  <!-- Fonts (non-render-blocking) & LCP Preload -->
+  <link rel="preload" as="image" href="assets/img/pedro-junqueira-portrait.webp" fetchpriority="high" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" /></noscript>
 
   <link rel="stylesheet" href="assets/css/styles.css" />
 
@@ -156,8 +158,8 @@
             <img
               src="assets/img/pedro-junqueira-portrait.webp"
               alt="Retrato profissional do advogado Pedro Antônio Junqueira de Mendonça"
-              width="1200"
-              height="1200"
+              width="800"
+              height="800"
               fetchpriority="high"
             />
           </div>
