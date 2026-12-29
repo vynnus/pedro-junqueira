@@ -1,0 +1,12 @@
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home3/amafed69/pedrojunqueira.adv.br/
+    - /bin/cp -f index.html $DEPLOYPATH
+    - /bin/cp -f trajetoria.html $DEPLOYPATH
+    - /bin/cp -f atuacao.html $DEPLOYPATH
+    - /bin/cp -f contato.html $DEPLOYPATH
+    - /bin/cp -f robots.txt $DEPLOYPATH
+    - /bin/cp -f sitemap.xml $DEPLOYPATH
+    - /bin/mkdir -p ${DEPLOYPATH}assets
+    - /bin/cp -Rf assets/* ${DEPLOYPATH}assets/
