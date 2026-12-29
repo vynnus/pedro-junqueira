@@ -64,6 +64,28 @@ a {
   text-decoration: none;
 }
 
+[id] {
+  scroll-margin-top: calc(var(--header-h) + 1.5rem);
+}
+
+.inline-link {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+  transition: color 0.2s var(--ease);
+}
+.inline-link:hover {
+  color: var(--copper-600);
+}
+.band-dark .inline-link:hover {
+  color: var(--copper-400);
+}
+.practice-title a:hover {
+  color: var(--copper-600);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
 :focus-visible {
   outline: 2px solid var(--copper-500);
   outline-offset: 3px;
