@@ -1,3 +1,5 @@
+AddDefaultCharset UTF-8
+
 # Compressão GZIP / Deflate
 <IfModule mod_deflate.c>
   AddOutputFilterByType DEFLATE text/html text/plain text/xml text/css text/javascript application/javascript application/json image/svg+xml

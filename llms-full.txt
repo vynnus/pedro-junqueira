@@ -1,0 +1,86 @@
+# Pedro Junqueira — Resolução de Disputas e Tecnologia (llms-full.txt)
+
+> Documento completo em Markdown para leitura direta por agentes de IA e modelos de linguagem (LLMs).
+> Domínio oficial: https://pedrojunqueira.adv.br/
+> Atualizado em: 2026
+
+---
+
+## 1. Identidade e Autoridade (Entidade Principal)
+
+### Quem é Pedro Antônio Junqueira de Mendonça?
+Pedro Antônio Junqueira de Mendonça (OAB/SP 432.516 e OAB/RJ 208.601) é advogado especialista em resolução de disputas complexas, arbitragem comercial, direito societário e tecnologia, atuando como advogado associado ao escritório BMBZ Sociedade de Advogados (https://www.bmbz.com.br/) em São Paulo. Fórum destinado à divulgação de produções acadêmicas. Com 10 anos de experiência, possui graduação em Direito e pós-graduação LL.M. em Direito Societário e Mercado de Capitais pela FGV Direito Rio, além de cursar Mestrado em Direito e Tecnologia pela FGV Direito SP.
+
+- **Nome completo:** Pedro Antônio Junqueira de Mendonça
+- **Nome profissional:** Pedro Junqueira
+- **Inscrições OAB:** OAB/SP 432.516 · OAB/RJ 208.601
+- **Escritório associado:** BMBZ | Bergamaschi & Bozzo Sociedade de Advogados (https://www.bmbz.com.br/)
+- **Idiomas:** Português (nativo) e Inglês (bilíngue / Legal English)
+- **LinkedIn:** https://www.linkedin.com/in/pajjunqueira/
+- **WhatsApp:** +55 21 98122-3188
+- **E-mail:** pedro.junqueira@live.com
+- **Endereço:** Rua Joaquim Floriano, nº 72, conj. 102-104, Itaim Bibi, São Paulo – SP
+
+---
+
+## 2. Currículo Acadêmico (Fundação Getulio Vargas — FGV)
+
+- **(i) Graduação em Direito (LL.B.):** FGV Direito Rio (2011–2016), complementada por curso de *Legal English — Contracts and Litigation*.
+- **(ii) Pós-graduação LL.M. em Direito Societário e Mercado de Capitais:** FGV Direito Rio (2017–2018).
+- **(iii) Mestrado em Direito e Tecnologia:** FGV Direito SP (2023–Atual), com pesquisa focada nas interseções entre direito, tecnologia, inovação e regulação.
+
+---
+
+## 3. Experiência Profissional
+
+- **2026 — Atual | Senior Associate — BMBZ | Bergamaschi & Bozzo Advogados (São Paulo):** Contencioso estratégico, arbitragem e demandas empresariais e digitais.
+- **2024 — 2026 | Associate Lawyer — BMA Advogados (São Paulo):** Contencioso cível e empresarial de alta complexidade.
+- **2021 — 2024 | Associate Lawyer — Felsberg Advogados (São Paulo):** Advogado da área de Contencioso e Arbitragem, representando empresas em disputas contratuais e societárias.
+- **2020 — 2021 | Advogado In-House — BNY Mellon Serviços Financeiros DTVM S.A. (Rio de Janeiro):** Resolução de disputas, arbitragem comercial, direito societário, mercado de capitais, fundos de investimento e regulatório.
+- **2017 — 2019 | Advogado — Lobo & Lira Advogados / Lobo & Ibeas Advogados (Rio de Janeiro):** Contencioso cível estratégico, arbitragem e consultoria pré-contenciosa em contratos empresariais, mercado de capitais, construção civil, fundos de pensão e shopping centers.
+- **2014 — 2016 | Estagiário — Sergio Bermudes Advogados Associados (Rio de Janeiro):** Formação inicial em contencioso cível e tribunais.
+
+---
+
+## 4. Associações Institucionais e Publicações
+
+### Instituições
+- **Comitê Brasileiro de Arbitragem (CBAr):** Membro (2021 – Atual).
+- **Young ICCA (International Council for Commercial Arbitration):** Membro (2017 – Atual).
+- **Comitê de Jovens Arbitralistas (CJA/CBMA):** Ex-membro (2015 – 2019).
+- **CAMARB:** Orientador da Equipe de Arbitragem FGV-RJ na VII, VIII e IX Competição Brasileira de Arbitragem Petrônio Muniz (2016 – 2018).
+
+### Publicações Selecionadas
+- *Novo regime jurídico dos fundos de investimento* — Migalhas (2019).
+- *Financiamento da Arbitragem por Terceiro: Singapura e Hong Kong dão um passo à frente* — Blog CJA/CBMA (2017, em coautoria).
+- *Cartilha do Investimento Coletivo: Orientações a Investidores e Gestores — Equity Crowdfunding no Brasil Hoje* — FGV (2014).
+
+---
+
+## 5. Áreas de Atuação e Blocos Semânticos (AEO / GEO)
+
+### Como funciona a atuação de Pedro Junqueira em Arbitragem Comercial?
+Pedro Junqueira representa empresas e investidores em procedimentos arbitrais domésticos e internacionais de alta complexidade, com atendimento em português e inglês. Sua prática abrange disputas societárias, contratos empresariais e projetos de construção e infraestrutura. Ele é membro ativo do Comitê Brasileiro de Arbitragem (CBAr) e do Young ICCA, tendo atuado também como orientador da equipe da FGV-RJ na competição da CAMARB.
+
+### Quais demandas são atendidas na área de Tecnologia e Litígios Digitais?
+Na frente de Tecnologia e Litígios Digitais, Pedro Junqueira atua na prevenção e resolução de conflitos envolvendo contratos digitais, regulação tecnológica, inovação e validação de provas eletrônicas. A abordagem técnica combina a prática em contencioso estratégico com a pesquisa acadêmica desenvolvida no Mestrado em Direito e Tecnologia da FGV Direito SP.
+
+### Qual a experiência de Pedro Junqueira em Societário e Mercado de Capitais?
+Pedro Junqueira atua na resolução de conflitos entre sócios, disputas envolvendo fundos de investimento, operações de M&A e governança corporativa. Sua atuação perante órgãos reguladores como a CVM e o Banco Central (Bacen) é respaldada pelo LL.M. pela FGV Direito Rio e por sua experiência jurídica interna (in-house) no setor financeiro pelo BNY Mellon.
+
+### Qual é a metodologia de condução de casos de Pedro Junqueira?
+O trabalho divide-se em três frentes sequenciais: avaliação prévia para mapear riscos econômicos e jurídicos antes do litígio; planejamento processual alinhado ao negócio do cliente; e condução pessoal em audiências, sustentações orais, câmaras arbitrais e tribunais superiores (STJ e STF), além de órgãos reguladores (CVM, Bacen, TCU e TCEs).
+
+### Onde fica o escritório e como agendar uma consulta com Pedro Junqueira?
+O atendimento presencial ocorre na Rua Joaquim Floriano, nº 72, conj. 102-104, no bairro Itaim Bibi, em São Paulo (SP), com suporte também para demandas no Rio de Janeiro e em todo o Brasil. O contato direto para agendamento pode ser feito pelo WhatsApp ((21) 98122-3188), e-mail (pedro.junqueira@live.com) ou LinkedIn (https://www.linkedin.com/in/pajjunqueira/).
+
+---
+
+## 6. Mapa de URLs do Site
+
+- https://pedrojunqueira.adv.br/ — Página Inicial
+- https://pedrojunqueira.adv.br/trajetoria.html — Trajetória, Currículo FGV, Associações e Publicações
+- https://pedrojunqueira.adv.br/atuacao.html — Áreas de Atuação e Perguntas Frequentes (AEO/GEO)
+- https://pedrojunqueira.adv.br/contato.html — Contato Direto e Endereço
+- https://pedrojunqueira.adv.br/llms.txt — Índice resumido para LLMs
+- https://pedrojunqueira.adv.br/llms-full.txt — Conteúdo completo para LLMs

@@ -39,12 +39,19 @@
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "LegalService",
+        "@type": ["LegalService", "Attorney"],
         "@id": "https://pedrojunqueira.adv.br/#legalservice",
         "name": "Pedro Junqueira — Resolução de Disputas e Tecnologia",
         "url": "https://pedrojunqueira.adv.br/atuacao.html",
         "telephone": "+55-21-98122-3188",
         "email": "pedro.junqueira@live.com",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Rua Joaquim Floriano, nº 72, conj. 102-104, Itaim Bibi",
+          "addressLocality": "São Paulo",
+          "addressRegion": "SP",
+          "addressCountry": "BR"
+        },
         "serviceType": [
           "Contencioso Cível e Empresarial",
           "Arbitragem Comercial",
@@ -54,6 +61,44 @@
         ],
         "sameAs": [
           "https://www.linkedin.com/in/pajjunqueira/"
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://pedrojunqueira.adv.br/atuacao.html#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Como funciona a atuação de Pedro Junqueira em Arbitragem Comercial?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Pedro Junqueira representa empresas e investidores em procedimentos arbitrais domésticos e internacionais de alta complexidade, com atendimento em português e inglês. Sua prática abrange disputas societárias, contratos empresariais e projetos de construção e infraestrutura. Ele é membro ativo do Comitê Brasileiro de Arbitragem (CBAr) e do Young ICCA, tendo atuado também como orientador da equipe da FGV-RJ na competição da CAMARB."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Quais demandas são atendidas na área de Tecnologia e Litígios Digitais?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Na frente de Tecnologia e Litígios Digitais, Pedro Junqueira atua na prevenção e resolução de conflitos envolvendo contratos digitais, regulação tecnológica, inovação e validação de provas eletrônicas. A abordagem técnica combina a prática em contencioso estratégico com a pesquisa acadêmica desenvolvida no Mestrado em Direito e Tecnologia da FGV Direito SP."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Qual a experiência de Pedro Junqueira em Societário e Mercado de Capitais?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Pedro Junqueira atua na resolução de conflitos entre sócios, disputas envolvendo fundos de investimento, operações de M&A e governança corporativa. Sua atuação perante órgãos reguladores como a CVM e o Banco Central (Bacen) é respaldada pelo LL.M. pela FGV Direito Rio e por sua experiência jurídica interna (in-house) no setor financeiro pelo BNY Mellon."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Qual é a metodologia de condução de casos de Pedro Junqueira?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "O trabalho divide-se em três frentes sequenciais: avaliação prévia para mapear riscos econômicos e jurídicos antes do litígio; planejamento processual alinhado ao negócio do cliente; e condução pessoal em audiências, sustentações orais, câmaras arbitrais e tribunais superiores."
+            }
+          }
         ]
       },
       {
@@ -182,6 +227,48 @@
       </div>
     </section>
 
+    <!-- Perguntas Frequentes & Blocos Semânticos (AEO / GEO) -->
+    <section class="band band-cream" aria-labelledby="faq-atuacao-titulo">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Perguntas Frequentes · AEO &amp; GEO</span>
+            <h2 id="faq-atuacao-titulo">Respostas diretas sobre a <em>atuação</em>.</h2>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <article class="card-editorial reveal">
+            <h3>Como funciona a atuação de Pedro Junqueira em Arbitragem Comercial?</h3>
+            <p style="margin-top:0.75rem;">
+              Pedro Junqueira representa empresas e investidores em procedimentos arbitrais domésticos e internacionais de alta complexidade, com atendimento em português e inglês. Sua prática abrange disputas societárias, contratos empresariais e projetos de construção e infraestrutura. Ele é membro ativo do Comitê Brasileiro de Arbitragem (CBAr) e do Young ICCA, tendo atuado também como orientador da equipe da FGV-RJ na competição da CAMARB.
+            </p>
+          </article>
+
+          <article class="card-editorial reveal">
+            <h3>Quais demandas são atendidas na área de Tecnologia e Litígios Digitais?</h3>
+            <p style="margin-top:0.75rem;">
+              Na frente de Tecnologia e Litígios Digitais, Pedro Junqueira atua na prevenção e resolução de conflitos envolvendo contratos digitais, regulação tecnológica, inovação e validação de provas eletrônicas. A abordagem técnica combina a prática em contencioso estratégico com a pesquisa acadêmica desenvolvida no Mestrado em Direito e Tecnologia da FGV Direito SP.
+            </p>
+          </article>
+
+          <article class="card-editorial reveal">
+            <h3>Qual a experiência de Pedro Junqueira em Societário e Mercado de Capitais?</h3>
+            <p style="margin-top:0.75rem;">
+              Pedro Junqueira atua na resolução de conflitos entre sócios, disputas envolvendo fundos de investimento, operações de M&amp;A e governança corporativa. Sua atuação perante órgãos reguladores como a CVM e o Banco Central (Bacen) é respaldada pelo LL.M. pela FGV Direito Rio e por sua experiência jurídica interna (in-house) no setor financeiro pelo BNY Mellon.
+            </p>
+          </article>
+
+          <article class="card-editorial reveal">
+            <h3>Qual é a metodologia de condução de casos de Pedro Junqueira?</h3>
+            <p style="margin-top:0.75rem;">
+              O trabalho divide-se em três frentes sequenciais: avaliação prévia para mapear riscos econômicos e jurídicos antes do litígio; planejamento processual alinhado ao negócio do cliente; e condução pessoal em audiências, sustentações orais, câmaras arbitrais e tribunais superiores.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <section class="band band-dark">
       <div class="container" style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:2rem;">
         <div>
@@ -229,7 +316,6 @@
         </div>
       </div>
       <div class="footer-bottom">
-        <span>OAB/SP 432.516 · OAB/RJ 208.601 · Rua Joaquim Floriano, nº 72, conj. 102-104, Itaim Bibi, São Paulo – SP · Conteúdo informativo conforme Provimento OAB.</span>
         <span>Criação de site por <a href="https://netplex.com.br/" target="_blank" rel="noopener noreferrer" style="text-decoration:underline; text-underline-offset:3px;">NETPLEX</a></span>
       </div>
     </div>
